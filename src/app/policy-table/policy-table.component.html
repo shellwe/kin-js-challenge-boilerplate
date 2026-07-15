@@ -1,0 +1,18 @@
+@if (policyNumbers().length > 0) {
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>Policy #</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (policyNumber of policyNumbers(); track policyNumber; let i = $index) {
+        <tr>
+          <td>{{ i + 1 }}</td>
+          <td>{{ policyNumber }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+}
