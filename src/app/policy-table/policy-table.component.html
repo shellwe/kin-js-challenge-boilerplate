@@ -1,20 +1,12 @@
 @if (policyRecords().length > 0) {
-  <table>
-    <thead>
-      <tr>
-        <th></th>
-        <th>Policy #</th>
-        <th>Is Valid</th>
-      </tr>
-    </thead>
-    <tbody>
-      @for (policyRecord of policyRecords(); track $index; let i = $index) {
-        <tr>
-          <td>{{ i + 1 }}</td>
-          <td>{{ policyRecord.policyNumber }}</td>
-          <td>{{ policyRecord.isValid }}</td>
-        </tr>
-      }
-    </tbody>
-  </table>
+<div class="policy-table">
+  <div class="policy-table__header"></div>
+  <div class="policy-table__header">Policy #</div>
+  <div class="policy-table__header">Is Valid</div>
+  @for (policyRecord of policyRecords(); track $index; let i = $index) {
+    <div>{{ i + 1 }}</div>
+    <div>{{ policyRecord.policyNumber }}</div>
+    <div>{{ policyRecord.isValid }}</div>
+  }
+</div>
 }

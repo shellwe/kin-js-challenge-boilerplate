@@ -3,8 +3,9 @@ import { calculatePolicyNumberChecksum, isValidPolicyNumber } from './checksum-v
 describe('calculatePolicyNumberChecksum', () => {
 
     it('Verifies checksum for number', () => {
-        const result = calculatePolicyNumberChecksum("345882865");
-        expect(result).toBe(231);
+        const result = calculatePolicyNumberChecksum("123456789");
+        expect(result).toBe(165 );
+        expect(result % 11).toBe(0);
     });
 it('returns a non-zero remainder for an invalid policy number', () => {
   const result = calculatePolicyNumberChecksum("664371495");
