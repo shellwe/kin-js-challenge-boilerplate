@@ -1,16 +1,18 @@
-@if (policyNumbers().length > 0) {
+@if (policyRecords().length > 0) {
   <table>
     <thead>
       <tr>
         <th></th>
         <th>Policy #</th>
+        <th>Is Valid</th>
       </tr>
     </thead>
     <tbody>
-      @for (policyNumber of policyNumbers(); track policyNumber; let i = $index) {
+      @for (policyRecord of policyRecords(); track $index; let i = $index) {
         <tr>
           <td>{{ i + 1 }}</td>
-          <td>{{ policyNumber }}</td>
+          <td>{{ policyRecord.policyNumber }}</td>
+          <td>{{ policyRecord.isValid }}</td>
         </tr>
       }
     </tbody>

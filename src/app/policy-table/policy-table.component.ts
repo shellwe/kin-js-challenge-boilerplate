@@ -1,5 +1,7 @@
 import { Component, input } from '@angular/core';
 
+import { PolicyRecord } from '../models/policy-record';
+
 @Component({
   selector: 'app-policy-table',
   imports: [],
@@ -7,6 +9,6 @@ import { Component, input } from '@angular/core';
   styleUrl: './policy-table.component.scss',
 })
 export class PolicyTableComponent {
-  policyNumbers = input<string[]>([]);
+  policyRecords = input<PolicyRecord[]>([]);
 
 }
