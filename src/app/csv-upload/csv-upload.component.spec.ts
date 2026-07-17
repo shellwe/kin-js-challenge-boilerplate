@@ -49,7 +49,6 @@ describe('CsvUploadComponent', () => {
     input.type = 'file';
     const file = new File(['457500000'], 'policies.csv', { type: 'text/csv' });
 
-    // simulate first selection resetting the native input's value
     await component.onFileSelected(fileSelectEvent(file));
     expect(component.fileName()).toBe('policies.csv');
   });

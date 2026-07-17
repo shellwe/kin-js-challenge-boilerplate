@@ -1,17 +1,26 @@
 .policy-table {
   display: grid;
+  grid-template-columns: 1fr 4fr 3fr;
   width: 100%;
-  grid-template-columns: auto 4fr 3fr;
-  grid-template-rows: auto;
-  border: 1px solid var(--color-neutral-700);
+  border: 2px solid var(--color-neutral-700);
   background-color: var(--color-neutral-700);
   gap: 2px;
+  margin-bottom: 2rem;
+
+  [role="row"] {
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-column: 1 / -1;
+    gap: 2px;
+
+    > div {
+      background-color: var(--color-neutral-100);
+      padding: 0.75rem;
+    }
+  }
+
   &__header {
     font-weight: bold;
     color: var(--color-neutral-800);
-  }
-  div{
-  background-color: var(--color-neutral-100);
-    padding: 0.75rem;
   }
 }

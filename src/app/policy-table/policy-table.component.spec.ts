@@ -18,7 +18,7 @@ describe('PolicyTableComponent', () => {
     ]);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelectorAll('tbody tr').length).toBe(3);
+    expect(compiled.querySelectorAll('.policy-table__row').length).toBe(3);
   });
 
   it('displays the policy number text in each row', () => {

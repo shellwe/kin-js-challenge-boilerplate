@@ -2,4 +2,7 @@
 
 <app-csv-upload (policyNumbersLoaded)="onPolicyNumbersLoaded($event)" />
 
-<app-policy-table [policyRecords]="policyRecords()" />
+@if (policyRecords().length > 0) {
+  <app-policy-table [policyRecords]="policyRecords()" />
+  <app-policy-submit [policyRecords]="policyRecords()" />
+}

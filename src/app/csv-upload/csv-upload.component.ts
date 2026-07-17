@@ -7,6 +7,7 @@ import { parseCsvText } from '../utils/csv-parser';
   templateUrl: './csv-upload.component.html',
   styleUrl: './csv-upload.component.scss',
 })
+
 export class CsvUploadComponent {
   policyNumbersLoaded = output<string[]>();
 
