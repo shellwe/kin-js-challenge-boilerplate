@@ -1,1 +1,8 @@
-<h1>Hello, Kin OCR</h1>
+<app-header />
+
+<app-csv-upload (policyNumbersLoaded)="onPolicyNumbersLoaded($event)" />
+
+@if (policyRecords().length > 0) {
+  <app-policy-table [policyRecords]="policyRecords()" />
+  <app-policy-submit [policyRecords]="policyRecords()" />
+}

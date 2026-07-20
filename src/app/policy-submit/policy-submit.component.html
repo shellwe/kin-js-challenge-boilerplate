@@ -1,0 +1,12 @@
+<div class="policy-submit">
+  <button class="policy-submit__button" type="button" (click)="onSubmit()">
+    Submit policy numbers
+  </button>
+
+  @if (resultMessage()) {
+  <p class="policy-submit__message" [class.policy-submit__message--error]="isError()"
+    [class.policy-submit__message--success]="!isError()" role="status">
+    {{ resultMessage() }}
+  </p>
+  }
+</div>

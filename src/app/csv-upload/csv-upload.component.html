@@ -1,0 +1,13 @@
+<h2>OCR File Upload</h2>
+<div class="csv-upload">
+  <input class="csv-upload__input" id="csv-file-input" type="file" accept=".csv" (change)="onFileSelected($event)" />
+  <label class="csv-upload__label" for="csv-file-input">Choose file</label>
+
+  @if (fileName()) {
+  <span class="csv-upload__file-name">{{ fileName() }}</span>
+  }
+
+  @if (errorMessage()) {
+  <p class="csv-upload__error" role="alert">{{ errorMessage() }}</p>
+  }
+</div>
