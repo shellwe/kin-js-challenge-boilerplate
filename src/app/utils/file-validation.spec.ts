@@ -6,8 +6,9 @@ function createFile(name: string, sizeInBytes: number): File {
 }
 
 describe('validateCsvFile', () => {
-  it('accepts a .csv file under the size limit', () => {
-    const file = createFile('policies.csv', 1.9 * 1024 * 1024);
+
+  it('accepts a file under 2MB', () => {
+    const file = createFile('policies.csv', MAX_FILE_SIZE_BYTES / 2);
     expect(validateCsvFile(file)).toBeNull();
   });
 
@@ -16,13 +17,18 @@ describe('validateCsvFile', () => {
     expect(validateCsvFile(file)).toBeNull();
   });
 
-  it('rejects a file that does not have a .csv extension', () => {
-    const file = createFile('policies.txt', 1000);
+  it('rejects a file over 2MB', () => {
+    const file = createFile('policies.csv', MAX_FILE_SIZE_BYTES + 1);
     expect(validateCsvFile(file)).not.toBeNull();
   });
 
-  it('rejects a file over 2MB', () => {
-    const file = createFile('policies.csv', 2.1 * 1024 * 1024);
+  it('accepts a file that has a .csv extension', () => {
+    const file = createFile('policies.csv', 1000);
+    expect(validateCsvFile(file)).toBeNull();
+  });
+
+  it('rejects a file that does not have a .csv extension', () => {
+    const file = createFile('policies.txt', 1000);
     expect(validateCsvFile(file)).not.toBeNull();
   });
 });

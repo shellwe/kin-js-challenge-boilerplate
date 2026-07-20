@@ -1,4 +1,4 @@
-import { Component, input, signal, inject } from '@angular/core';
+import { Component, input, signal, inject, effect } from '@angular/core';
 import { PolicyRecord } from '../models/policy-record';
 import { PolicyApiService } from '../services/policy-api.service';
 
@@ -14,6 +14,14 @@ export class PolicySubmitComponent {
 
   resultMessage = signal<string | null>(null);
   isError = signal(false);
+
+  constructor() {
+    effect(() => {
+      this.policyRecords();
+      this.resultMessage.set(null);
+      this.isError.set(false);
+    });
+  }
 
   onSubmit(): void {
     this.policyApiService.submitPolicyNumbers(this.policyRecords()).subscribe({

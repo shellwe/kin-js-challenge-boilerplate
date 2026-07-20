@@ -10,7 +10,6 @@ import { parseCsvText } from '../utils/csv-parser';
 
 export class CsvUploadComponent {
   policyNumbersLoaded = output<string[]>();
-
   fileName = signal<string | null>(null);
   errorMessage = signal<string | null>(null);
 
@@ -32,8 +31,8 @@ export class CsvUploadComponent {
     }
 
     this.errorMessage.set(null);
-    const text = await file.text();
-    this.policyNumbersLoaded.emit(parseCsvText(text));
+    const csvText = await file.text();
+    this.policyNumbersLoaded.emit(parseCsvText(csvText));
     input.value = '';
   }
 }

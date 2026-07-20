@@ -44,8 +44,8 @@
       }
     }
 
-    &__input:focus-visible+&__label {
-      outline: 2px solid;
+    &:focus-within label {
+      outline: 2px solid var(--color-secondary-700);
       outline-offset: 2px;
     }
 

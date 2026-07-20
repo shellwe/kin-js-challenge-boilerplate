@@ -44,12 +44,4 @@ describe('CsvUploadComponent', () => {
 
     expect(component.fileName()).toBe('policies.csv');
   });
-  it('allows re-selecting the same file name to re-trigger the change event', async () => {
-    const input = document.createElement('input');
-    input.type = 'file';
-    const file = new File(['457500000'], 'policies.csv', { type: 'text/csv' });
-
-    await component.onFileSelected(fileSelectEvent(file));
-    expect(component.fileName()).toBe('policies.csv');
-  });
 });
