@@ -26,18 +26,4 @@ describe('findPossibleCorrections', () => {
   });
 
 
-
-
-
-
-
-
-
-
-  it('TEMP - manual check', () => {
-    const tempPolicyNumber = '457500000';
-    console.log(`Here are possible solutions to: ${tempPolicyNumber}`);
-    console.log(findPossibleCorrections(tempPolicyNumber));
-  });
-
 });
