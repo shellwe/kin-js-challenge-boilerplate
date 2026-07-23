@@ -24,7 +24,7 @@ describe('PolicyApiService', () => {
   });
 
   it('posts policy records to the jsonplaceholder endpoint', () => {
-    const records = [{ policyNumber: '457500000', isValid: true }];
+    const records = [{ policyNumber: '457500000', result: 'valid' as const }];
 
     service.submitPolicyNumbers(records).subscribe();
 

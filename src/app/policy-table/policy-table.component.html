@@ -3,14 +3,14 @@
   <div class="policy-table__header" role="row">
     <div role="columnheader"></div>
     <div role="columnheader">Policy #</div>
-    <div role="columnheader">Is Valid</div>
+    <div role="columnheader">Result</div>
   </div>
   @for (policyRecord of policyRecords(); track $index; let i = $index) {
-  <div class="policy-table__row" role="row">
-    <div role="cell">{{ i + 1 }}</div>
-    <div role="cell">{{ policyRecord.policyNumber }}</div>
-    <div role="cell">{{ policyRecord.isValid }}</div>
-  </div>
+    <div class="policy-table__row" role="row">
+      <div role="cell">{{ i + 1 }}</div>
+      <div role="cell">{{ policyRecord.policyNumber }}</div>
+      <div role="cell">{{ policyRecord.result }}</div>
+    </div>
   }
 </div>
 }

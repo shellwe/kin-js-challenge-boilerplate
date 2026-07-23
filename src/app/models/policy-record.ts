@@ -1,4 +1,7 @@
+export type PolicyNumberResult = 'valid' | 'corrected' | 'AMB' | 'error';
+
 export interface PolicyRecord {
   policyNumber: string;
-  isValid: boolean;
+  result: PolicyNumberResult;
+  correctedPolicyNumber?: string;
 }
