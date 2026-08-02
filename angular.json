@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "kin-ocr": {
+    "policy-ocr-validator": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -17,7 +17,7 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "outputPath": "dist/kin-ocr",
+            "outputPath": "dist/policy-ocr-validator",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -62,10 +62,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "kin-ocr:build:production"
+              "buildTarget": "policy-ocr-validator:build:production"
             },
             "development": {
-              "buildTarget": "kin-ocr:build:development"
+              "buildTarget": "policy-ocr-validator:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -73,7 +73,7 @@
         "extract-i18n": {
           "builder": "@angular/build:extract-i18n",
           "options": {
-            "buildTarget": "kin-ocr:build"
+            "buildTarget": "policy-ocr-validator:build"
           }
         },
         "test": {

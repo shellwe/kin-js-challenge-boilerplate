@@ -2,8 +2,8 @@
   display: grid;
   grid-template-columns: 1fr 4fr 3fr;
   width: 100%;
-  border: 2px solid var(--color-neutral-700);
-  background-color: var(--color-neutral-700);
+  border: 2px solid #5c5c5c;
+  background-color: #5c5c5c;
   gap: 2px;
   margin-bottom: 2rem;
 
@@ -14,13 +14,13 @@
     gap: 2px;
 
     >div {
-      background-color: var(--color-neutral-100);
+      background-color: #f8f8f8;
       padding: 0.75rem;
     }
   }
 
   &__header {
     font-weight: bold;
-    color: var(--color-neutral-800);
+    color: #383838;
   }
 }

@@ -5,18 +5,18 @@
     padding: 0.5rem 1rem;
     border-radius: 4px;
     cursor: pointer;
-    background-color: var(--color-secondary-300);
-    color: var(--color-secondary-100);
+    background-color: #2a8a9e;
+    color: #e3f1f4;
     font-weight: 600;
     border-radius: .5rem;
     border: 1px solid transparent;
 
     &:hover {
-      background-color: var(--color-secondary-400);
+      background-color: #136e72;
     }
 
     &:focus-visible {
-      outline: 2px solid var(--color-secondary-700);
+      outline: 2px solid #013f2e;
       outline-offset: 2px;
     }
   }
@@ -27,12 +27,12 @@
   }
 
   &__message--success {
-    color: var(--color-success-400);
-    background-color: var(--color-success-100);
+    color: #2b8636;
+    background-color: #e2f8e5;
   }
 
   &__message--error {
-    color: var(--color-warning-400);
-    background-color: var(--color-warning-100);
+    color: #a10e2b;
+    background-color: #fbe3e6;
   }
 }
