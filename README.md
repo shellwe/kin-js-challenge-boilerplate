@@ -1,20 +1,18 @@
-# KinOcr
+# Policy OCR Validator
 
-## Instructions
+An Angular application that uploads a CSV of scanned policy numbers, validates them (format + checksum), and submits the valid records to an API.
 
-Your Kin recruiting contact should have sent you a set of instructions for this test.
+This initial reason for this project is it was a take home challenge for a job interview. I didn't get the position but I am still proud of what I learned so I made some modifications to the project removing the scaffolding that the company I was interviewing with did and put it in my portfolio.
 
-## How to use this boilerplate
+The file needed for input would be a list of policies (or really anything) that would be 9 characters long and all numbers. The ideal format would be a file with just this
 
-We are a Typescript-first shop and value your understanding of TS/JS over Angular. If you have never used Angular before, you can find the framework documentation here: https://angular.dev/overview.
+`222222222, 222222228, 333393333, 457500000`
 
-All of our applications are using the modern versions of Angular, so feel free to use [standalone components](https://angular.dev/essentials/components) and the [new control flow syntax](https://blog.angular.io/meet-angulars-new-control-flow-a02c6eee7843) to make it feel more like React, Vue or Svelt if that's what you are used to.
+However, if there are extra spaces or new lines there are controls in place to correct that.
 
-Feel free to remove routing or upgrade any of the dependencies if you need to.
+The API upload just sends to a test site and not a a real API site.
 
-Please use the `./sample.csv` file as input into your application.
-
-## Running this boilerplate
+## Running the app
 
 The app will default to running on localhost:4200.
 
@@ -24,7 +22,9 @@ To run tests, enter the command ```npm test```.
 
 ## Testing
 
-Several tests were created with the Jasmine testing suite along with Karma that runs the tests in a headless browser. There are also several manual tests were created with sample files in the `/samples` folder. This includes a file over 2 MB, a txt file, a file with values less than 9 characters and a file with letters, and one that has multiple lines and additional commas.
+Several tests were created with the Jasmine testing suite along with Karma that runs the tests in a headless browser. There are also several manual tests were created with sample files in `src/assets/samples`, which are also selectable from the "try a sample file" dropdown in the app itself. This includes a file over 2 MB, a txt file, a file with values less than 9 characters and a file with letters, and one that has multiple lines and additional commas.
+
+If you want to manually test the hash, you can use the hash calculater in src/assets/Hash calculator.xlsx. You basically place the number along the first row and it runs the calulator on it to determine if it hashes correctly.
 
 ## Sections
 
