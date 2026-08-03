@@ -20,6 +20,14 @@ To run the app, enter the command ```npm start``` in the terminal.
 
 To run tests, enter the command ```npm test```.
 
+## Deploying to GitHub Pages
+
+The live site is published at https://shellwe.github.io/angular-policy-hash-challenge/.
+
+Deployment is automatic: `.github/workflows/deploy-pages.yml` builds the app and publishes it to GitHub Pages on every push to `main`. To ship an update, just commit and push (or merge a PR) into `main` — no manual steps needed. You can watch the deploy under the repo's **Actions** tab, and it can also be triggered manually from there via **Run workflow** if you need to redeploy without a new commit.
+
+This only needs to be set up once per repo: in **Settings → Pages**, set **Source** to **GitHub Actions**. If you ever rename the repo again, update the `--base-href` flag in `deploy-pages.yml` to match the new repo name, since GitHub Pages serves project sites at `/<repo-name>/`.
+
 ## Testing
 
 Several tests were created with the Jasmine testing suite along with Karma that runs the tests in a headless browser. There are also several manual tests were created with sample files in `src/assets/samples`, which are also selectable from the "try a sample file" dropdown in the app itself. This includes a file over 2 MB, a txt file, a file with values less than 9 characters and a file with letters, and one that has multiple lines and additional commas.
