@@ -49,6 +49,21 @@
       outline-offset: 2px;
     }
 
+    &__divider {
+      margin-right: 1rem;
+      color: #5c5c5c;
+    }
+
+    &__sample-label {
+      margin-right: 0.5rem;
+    }
+
+    &__sample-select {
+      padding: 0.35rem 0.5rem;
+      border-radius: .5rem;
+      border: 1px solid #5c5c5c;
+    }
+
     .csv-upload__error {
       color: #a10e2b;
       background-color: #fbe3e6;

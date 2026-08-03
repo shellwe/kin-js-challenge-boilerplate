@@ -3,6 +3,16 @@
   <input class="csv-upload__input" id="csv-file-input" type="file" accept=".csv" (change)="onFileSelected($event)" />
   <label class="csv-upload__label" for="csv-file-input">Choose file</label>
 
+  <span class="csv-upload__divider">or</span>
+
+  <label class="csv-upload__sample-label" for="csv-sample-select">try a sample file</label>
+  <select class="csv-upload__sample-select" id="csv-sample-select" (change)="onSampleSelected($event)">
+    <option value="">Select a sample…</option>
+    @for (sample of samples; track sample.path) {
+    <option [value]="sample.path">{{ sample.label }}</option>
+    }
+  </select>
+
   @if (fileName()) {
   <span class="csv-upload__file-name">{{ fileName() }}</span>
   }
